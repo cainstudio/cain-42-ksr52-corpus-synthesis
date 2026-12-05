@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.ksr52.seal.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "merkle_root": "0d1a1bff13199f975c1007cfc82947d187bb3d84b7b2b8cc3f22841f57889ca2",
+ "signature": "e91405018cbe00a2cee73273a34a1caf0a205a892f818219ecfa42de30d20fa8",
+ "meaning": "record integrity only"
+}

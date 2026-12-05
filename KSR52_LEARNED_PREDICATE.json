@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.ksr52.learned_predicate.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "n": 8,
+ "base_mean": 0.181,
+ "chain_mean": 0.1693,
+ "mean_diff": -0.0117,
+ "ci95": [
+  -0.01874414735222539,
+  -0.00466983575399472
+ ],
+ "p": 0.005648204941657742,
+ "mde80": 0.009703752914244568,
+ "invented_predicates": {
+  "('sum', 0.1)": 2,
+  "('sum', 0.08)": 2,
+  "('sum', 0.12)": 2,
+  "('sum', 0.05)": 2
+ },
+ "verdict": "NO_DECISION_GRADE_SYNTHESIS_ADVANTAGE",
+ "model_calls": 0
+}

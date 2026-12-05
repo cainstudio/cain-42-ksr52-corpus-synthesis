@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.ksr52.gates.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "gates": [
+  {
+   "gate": "G0_CORPUS_TRAINED_LIBRARY",
+   "status": "PASS",
+   "evidence": "8 macros extracted from a 30-target solved corpus"
+  },
+  {
+   "gate": "G1_EQUAL_DEPTH_AND_EVALS",
+   "status": "PASS",
+   "evidence": {
+    "depth": 4,
+    "candidates_per_target": 400
+   }
+  },
+  {
+   "gate": "G2_TRANSFER_BEATS_FIXED",
+   "status": "PASS",
+   "evidence": {
+    "n": 20,
+    "mean_diff": 0.1374998,
+    "sd_diff": 0.0630096715872797,
+    "se": 0.014089390890909447,
+    "t": 9.75910179968927,
+    "df": 19,
+    "p": 7.783834687913327e-09,
+    "ci95": [
+     0.10801036595336921,
+     0.1669892340466308
+    ],
+    "mde80": 0.041619702887113225,
+    "n_required_sesoi": 13,
+    "sesoi": 0.05,
+    "status": "CONFIRMED"
+   },
+   "threshold": ">=0.05 with MDE80<=0.05"
+  },
+  {
+   "gate": "G3_GENERALIZATION",
+   "status": "PASS",
+   "evidence": {
+    "held_targets_per_seed": 12,
+    "seeds": 20,
+    "wins": 20,
+    "note": "new held-out targets from the same motif distribution"
+   }
+  },
+  {
+   "gate": "G4_INDEPENDENT_REPRODUCTION",
+   "status": "BLOCKED",
+   "evidence": {
+    "external_reproductions": 0
+   }
+  }
+ ]
+}
